@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/SillyBunnyTeam/SillyBunny/release/screenshots/sillybunny-banner-main-dark.png" alt="SillyBunny" width="100%">
+
 # SillyBunny Team 🐰
 
 We build and maintain [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny), a modernized and opinionated fork of [SillyTavern](https://github.com/SillyTavern/SillyTavern) with built-in tutorials, presets, extensions, agentic RP features, conversation mode, and more features coming in the future.

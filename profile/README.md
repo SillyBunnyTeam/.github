@@ -6,12 +6,13 @@ We build and maintain [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
 
 This organization also hosts extensions for SillyBunny made by the devs.
 
-> SillyBunny is currently in active development and considered beta quality. Report specific SillyBunny issues on the main repo, and extension issues on the specific extension repos.
+> SillyBunny is currently in active development, with v2.0.0 being the current stable release. Report specific SillyBunny issues on the main repo, and extension issues on the specific extension repos.
 
 ## Organization Members
 - [Geechan](https://github.com/Geechan)
 - [TheLonelyDevil9 (TLD)](https://github.com/TheLonelyDevil9)
 - [voldomero](https://github.com/voldomero)
+- [cspiritsong](https://github.com/cspiritsong)
 
 ## Extensions and Projects
 

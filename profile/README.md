@@ -12,7 +12,6 @@ This organization also hosts extensions for SillyBunny made by the devs.
 - [Geechan](https://github.com/Geechan)
 - [TheLonelyDevil9 (TLD)](https://github.com/TheLonelyDevil9)
 - [voldomero](https://github.com/voldomero)
-- [cspiritsong](https://github.com/cspiritsong)
 
 ## Extensions and Projects
 

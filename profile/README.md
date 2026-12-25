@@ -1,31 +1,38 @@
-<img src="https://raw.githubusercontent.com/SillyBunnyTeam/SillyBunny/release/screenshots/sillybunny-banner-main-dark.png" alt="SillyBunny" width="100%">
+<a href="https://github.com/SillyBunnyTeam/SillyBunny"><img src="https://raw.githubusercontent.com/SillyBunnyTeam/SillyBunny/release/screenshots/sillybunny-social-preview.png" alt="SillyBunny: a SillyTavern fork with a Bun runtime, detailed human interface guidelines, and modernised features" width="100%"></a>
 
-# SillyBunny Team 🐰
+We make **[SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)**, a free and open-source application for character-based AI roleplay and story writing. It's an unofficial fork of [SillyTavern](https://github.com/SillyTavern/SillyTavern), designed for new and power users alike.
 
-We build and maintain [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny), a modernized and opinionated fork of [SillyTavern](https://github.com/SillyTavern/SillyTavern) with built-in tutorials, presets, extensions, agentic RP features, conversation mode, and more features coming in the future.
+- **A focused interface.** SillyBunny follows GNOME's interface guidelines and libadwaita's styling, on both desktop and mobile.
+- **Easy to install.** We provide installers for Windows, macOS and Linux, a dedicated Android app, and a Docker image.
+- **Two chat modes.** Roleplay suits long scenes and stories, and Conversation looks and feels like a messaging app.
+- **In-chat agents.** Run extra tasks before, after or alongside the main reply, on a separate model if you like.
+- **Compatible with SillyTavern.** Import your existing data, and keep using most SillyTavern extensions.
 
-This organization also hosts extensions for SillyBunny made by the devs.
+**[Download SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny/releases/latest)** • [Installation guide](https://github.com/SillyBunnyTeam/SillyBunny/blob/release/docs/INSTALLATION.md) • [Discord](https://discord.gg/dXr2KtFrpC)
 
-> SillyBunny is currently in active development, with v2.0.0 being the current stable release. Report specific SillyBunny issues on the main repo, and extension issues on the specific extension repos.
+## Our Extensions
 
-## Organization Members
-- [Geechan](https://github.com/Geechan)
-- [TheLonelyDevil9 (TLD)](https://github.com/TheLonelyDevil9)
-- [voldomero](https://github.com/voldomero)
+We also maintain extensions for SillyBunny. Quick Image Gen comes built in, and you can install the others with a single button in **Home ▸ Bundled Extras**.
 
-## Extensions and Projects
+| Extension | What it does |
+| --- | --- |
+| [Alternate Descriptions](https://github.com/SillyBunnyTeam/SillyBunny-AlternateDescriptions) | Keeps several versions of a character's description, personality and other fields, so you can switch between them |
+| [Deep Swipe](https://github.com/SillyBunnyTeam/SillyBunny-Deep-Swipe) | Lets you swipe for a new version of any message in the chat, not just the last one |
+| [Dialogue Colours](https://github.com/SillyBunnyTeam/SillyBunny-Dialogue-Colours) | Gives each character's dialogue its own colour, saved per chat, per card or everywhere |
+| [Macro Enhanced](https://github.com/SillyBunnyTeam/SillyBunny-MacroEnhanced) | Adds utility, logic and lorebook macros, macros of your own, and a workbench to test them |
+| [Quick Image Gen](https://github.com/SillyBunnyTeam/SillyBunny-Quick-Image-Gen) | Makes pictures from a prompt or from the current scene, with style presets and a gallery |
+| [Time Machine](https://github.com/SillyBunnyTeam/SillyBunny-Time-Machine) | Keeps earlier versions of your character cards, lorebooks and presets, so you can compare and restore them |
 
-### Prompting, World Info, and Scripting
+Alternate Descriptions and Deep Swipe are our forks of extensions by [Nbrown725](https://github.com/nbrown725/SillyTavern-AlternateDescriptions) and [Rurijian](https://github.com/Rurijian/deep-swipe). We no longer maintain our archived repositories.
 
-- [Macro Enhanced](https://github.com/SillyBunnyTeam/SillyBunny-MacroEnhanced) — Adds utility, logic, state, lorebook, and custom macros.
-- [Time Machine](https://github.com/SillyBunnyTeam/SillyBunny-Time-Machine) — Check the versions of your characters, lorebooks and presets, with a comparison view and one-click restore.
+## Get Help
 
-### Forks and Adaptations
+- **Found a bug, or have a feature request?** Tell us in SillyBunny's [issue tracker](https://github.com/SillyBunnyTeam/SillyBunny/issues). For an extension, use its own repository.
+- **Have a question?** Ask it in our [Discussions](https://github.com/SillyBunnyTeam/SillyBunny/discussions) or on [Discord](https://discord.gg/dXr2KtFrpC).
+- **Found a security problem?** Please report it in private. Our [security policy](https://github.com/SillyBunnyTeam/SillyBunny/blob/release/docs/SECURITY.md) explains how.
 
-- [Deep Swipe](https://github.com/SillyBunnyTeam/SillyBunny-Deep-Swipe) — SillyBunny fork of Deep Swipe: regenerate or browse swipes on any message in the chat, not just the last one.
-- [Alternate Descriptions](https://github.com/SillyBunnyTeam/SillyBunny-AlternateDescriptions) — Keep multiple versions of a character's fields in one card and allows switching between them.
-- [Dialogue Colours](https://github.com/SillyBunnyTeam/SillyBunny-Dialogue-Colours) — Gives each character's dialogue its own colour, saved per chat, per card or everywhere.
-- [Quick Image Gen](https://github.com/SillyBunnyTeam/SillyBunny-Quick-Image-Gen) — Generate images in chat with 18 backends or custom APIs, style presets and LLM-written prompts.
+## The Team
 
-## Special Thanks
-**Project Founder:** - [platberlitz (purachina)](https://github.com/platberlitz) Founded SillyBunny and authored the core foundation for the project.
+[Geechan](https://github.com/Geechan), [TheLonelyDevil9](https://github.com/TheLonelyDevil9) and [voldomero](https://github.com/voldomero).
+
+Thank you to [purachina](https://github.com/platberlitz), who first created SillyBunny.
